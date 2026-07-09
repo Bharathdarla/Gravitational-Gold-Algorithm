@@ -1,4 +1,7 @@
-//@version=6
+
+\\Tried an indicator Delta X which pridicts minute displacement in the few seconds and indi-1 == not working
+
+
 indicator("Delta X: EMA - Price with RSI Variables", overlay=false)
 
 //━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
