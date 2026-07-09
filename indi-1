@@ -1,6 +1,7 @@
 
-\\Tried an indicator Delta X which pridicts minute displacement in the few seconds and indi-1 == not working
+//Tried an indicator Delta X which pridicts minute displacement in the few seconds and indi-1 == not working
 
+// Changing few might give a proper momentum
 
 indicator("Delta X: EMA - Price with RSI Variables", overlay=false)
 
